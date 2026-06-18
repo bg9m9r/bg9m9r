@@ -11,7 +11,7 @@ game-playing bot.
 - **[majik](https://github.com/bg9m9r/majik)** — engine + authoritative server. C# / .NET 10, REST + SignalR. Modern card pool embedded (~22k cards).
 - **[majik.portal](https://github.com/bg9m9r/majik.portal)** — web client. Angular 21, NgRx Signals, Tailwind v4, real-time game board.
 
-▶️ **Live:** [majik-portal.onrender.com](https://majik-portal.onrender.com)
+▶️ **Live:** [majik.tech](https://majik.tech)
 
 ### 🛠 Stack
 C# / .NET · TypeScript / Angular · SignalR · NgRx · Tailwind
